@@ -64,7 +64,7 @@ let skn = setInterval(function () {
         i = 0;
     }
 
-}, 1000);
+}, 500);
 
 let me=document.querySelector('#me')
 me.addEventListener('click',function(e){
