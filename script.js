@@ -86,4 +86,8 @@ ayu.addEventListener('click',function(e){
 window.open('https://github.com/Sarvagya-2509/ip-sakt-sahayak')    
 })
 
+let open=document.querySelector('#generate')
+open.addEventListener('click',function(e){
+    window.open('card.html')
+})
 
